@@ -1,0 +1,15 @@
+=== neurocon (data\raw\neurocon) ===
+  files total: 0
+  subjects (sub-*): 0
+  resting-state bold files: 0
+  T1w files: 0
+  table-like files (clinical data?): []
+  RepetitionTime values in sidecars: {}
+
+=== taowu (data\raw\taowu) ===
+  files total: 0
+  subjects (sub-*): 0
+  resting-state bold files: 0
+  T1w files: 0
+  table-like files (clinical data?): []
+  RepetitionTime values in sidecars: {}
