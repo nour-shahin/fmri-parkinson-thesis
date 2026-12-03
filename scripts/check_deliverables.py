@@ -39,6 +39,7 @@ for k in bib_keys:
         problems.append(f"no PDF found: {PDFS / (k + '.pdf')}")
 
 survey = (LIT / "survey_draft.md").read_text(encoding="utf8")
+survey = re.sub(r"`[^`]*`", "", survey)  # ignore inline code, e.g. the [@citekey, p. N] format example
 row_text = {r["citekey"]: " ".join(r.values()) for r in rows}
 
 
