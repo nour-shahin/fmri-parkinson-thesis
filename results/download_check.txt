@@ -1,15 +1,15 @@
 === neurocon (data\raw\neurocon) ===
-  files total: 0
-  subjects (sub-*): 0
-  resting-state bold files: 0
-  T1w files: 0
-  table-like files (clinical data?): []
-  RepetitionTime values in sidecars: {}
+  files total: 257
+  subjects (sub-*): 43
+  resting-state bold files: 85
+  T1w files: 43
+  table-like files (clinical data?): ['neurocon\\neurocon_patients.tsv']
+  RepetitionTime values in sidecars: {'bold': ['3.48'], 'T1w': ['1.94']}
 
 === taowu (data\raw\taowu) ===
-  files total: 0
-  subjects (sub-*): 0
-  resting-state bold files: 0
-  T1w files: 0
-  table-like files (clinical data?): []
-  RepetitionTime values in sidecars: {}
+  files total: 161
+  subjects (sub-*): 40
+  resting-state bold files: 40
+  T1w files: 40
+  table-like files (clinical data?): ['taowu\\taowu_patients.tsv']
+  RepetitionTime values in sidecars: {'bold': ['2'], 'T1w': ['2.53']}

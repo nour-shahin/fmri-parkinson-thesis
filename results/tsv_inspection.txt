@@ -1,0 +1,40 @@
+=== neurocon ===
+  table: neurocon\neurocon\neurocon_patients.tsv
+  rows: 43, columns: ['code', 'status', 'UPDRS_motor_ON', 'UPDRS_motor_OFF', 'Treatment', 'age', 'sex', 'H&Y', 'birthdate', 'scan_date']
+            code  status  UPDRS_motor_ON  UPDRS_motor_OFF Treatment  age sex  H&Y   birthdate   scan_date
+0  control032014  NORMAL             NaN              NaN       NaN   53   M  NaN   6/16/1959   11/4/2012
+1  control032015  NORMAL             NaN              NaN       NaN   64   M  NaN   1/30/1948   11/4/2012
+2  control032016  NORMAL             NaN              NaN       NaN   58   F  NaN   10/5/1954   11/4/2012
+3  control032017  NORMAL             NaN              NaN       NaN   77   F  NaN   3/27/1935  11/11/2012
+4  control032018  NORMAL             NaN              NaN       NaN   55   F  NaN    4/3/1957  11/11/2012
+5  control032019  NORMAL             NaN              NaN       NaN   56   F  NaN   1/20/1956  12/15/2012
+6  control032020  NORMAL             NaN              NaN       NaN   76   F  NaN  10/18/1937   7/20/2013
+7  control032021  NORMAL             NaN              NaN       NaN   56   F  NaN   4/17/1957   7/20/2013
+  value counts for 'status': {'PD': 27, 'NORMAL': 16}
+  value counts for 'sex': {'F': 22, 'M': 21}
+  value counts for 'H&Y': {2.0: 21, nan: 16, 1.0: 2, 1.5: 2, 2.5: 2}
+  subjects with bold scans: 43
+  bold scans per subject (scans: how many subjects): {2: 42, 1: 1}
+  example subject IDs: ['sub-control032014', 'sub-control032015', 'sub-control032016', 'sub-control032017', 'sub-control032018', 'sub-control032019'] ... ['sub-patient032054', 'sub-patient032055', 'sub-patient032056']
+  example bold file names: ['sub-patient032056_task-resting_run-1_bold.nii.gz', 'sub-patient032056_task-resting_run-2_bold.nii.gz', 'sub-patient032055_task-resting_run-1_bold.nii.gz']
+
+=== taowu ===
+  table: taowu\taowu\taowu_patients.tsv
+  rows: 40, columns: ['name', 'sex', 'age', 'scan_date', 'mmse', 'n_timepoints', 'disease_duration', 'H_Y']
+            name sex  age scan_date  mmse  n_timepoints  disease_duration  H_Y
+0  control032057   F   64   9/24/11    30           239               NaN  NaN
+1  control032058   M   73   9/24/11    27           239               NaN  NaN
+2  control032059   M   67    2/4/12    29           239               NaN  NaN
+3  control032060   M   70    2/4/12    30           239               NaN  NaN
+4  control032061   F   75    2/4/12    29           239               NaN  NaN
+5  control032062   M   62    2/4/12    30           239               NaN  NaN
+6  control032063   M   71   2/19/12    27           239               NaN  NaN
+7  control032064   M   75   2/19/12    30           239               NaN  NaN
+  value counts for 'sex': {'M': 23, 'F': 17}
+  value counts for 'mmse': {30: 16, 29: 12, 28: 6, 27: 4, 26: 2}
+  value counts for 'n_timepoints': {239: 40}
+  value counts for 'H_Y': {nan: 20, 2.0: 7, 1.0: 5, 2.5: 5, 1.5: 2, 3.0: 1}
+  subjects with bold scans: 40
+  bold scans per subject (scans: how many subjects): {1: 40}
+  example subject IDs: ['sub-control032057', 'sub-control032058', 'sub-control032059', 'sub-control032060', 'sub-control032061', 'sub-control032062'] ... ['sub-patient032094', 'sub-patient032095', 'sub-patient032096']
+  example bold file names: ['sub-patient032096_task-resting_bold.nii.gz', 'sub-patient032095_task-resting_bold.nii.gz', 'sub-patient032094_task-resting_bold.nii.gz']
