@@ -1,0 +1,29 @@
+=== NEUROCON ===
+[HC] subjects=16, bold scans=31
+  age: n=16, mean=67.62, sd=11.89, min=46, max=82
+  sex: {'F': 12, 'M': 4}
+  subjects with only 1 scan: ['control032015']
+[PD] subjects=27, bold scans=54
+  age: n=27, mean=68.70, sd=10.55, min=45, max=86
+  sex: {'M': 17, 'F': 10}
+  subjects with only 1 scan: []
+[PD only]
+  H&Y: n=27, mean=1.93, sd=0.33, min=1, max=2.5
+  UPDRS_motor_ON : n=27, mean=9.22, sd=5.26, min=0, max=19
+  UPDRS_motor_OFF: n=27, mean=28.33, sd=9.27, min=10, max=43
+  Treatment values: {'Madopar ON-OFF': 10, 'Madopar din 2007 ON-OFF': 1, 'No Madopar (agonist, mirapexin)': 1, 'No Madopar (agonist?)': 1, 'No treatment': 1, 'Madopar for 1 year ON-OFF': 1, 'Madopar for 1 week': 1, 'Duodopa ON-OFF, duodopa pump (severe)': 1, 'Madopar ON-OFF, azilect': 1, 'Stalevo (carbidopa/entacapone/levodopa), Ropinirol, azilect': 1, 'Rasagilina, Mirapexin': 1, 'madopar ON-OFF, azilect, mirapexin': 1, 'Madopar ON-OFF, azilect, neurpro': 1, 'Mirapexin, azilect': 1, 'Positive Madopar test on scanning day': 1, 'Madopar ON-OFF, azilect, stalevo, neurpro': 1, 'Madopar ON-OFF, azilect, mirapexin': 1, 'Madopar ON-OFF, azilect, reqip moditab': 1}
+  columns present: ['code', 'status', 'UPDRS_motor_ON', 'UPDRS_motor_OFF', 'Treatment', 'age', 'sex', 'H&Y', 'birthdate', 'scan_date', 'group', 'n_bold']
+
+=== Tao Wu ===
+[HC] subjects=20
+  age: n=20, mean=64.75, sd=5.58, min=57, max=75
+  sex: {'M': 12, 'F': 8}
+  MMSE: n=20, mean=29.05, sd=1.32, min=26, max=30
+[PD] subjects=20
+  age: n=20, mean=65.20, sd=4.42, min=58, max=74
+  sex: {'M': 11, 'F': 9}
+  MMSE: n=20, mean=28.75, sd=1.07, min=26, max=30
+[PD only]
+  H_Y: n=20, mean=1.88, sd=0.63, min=1, max=3
+  disease_duration: n=20, mean=5.40, sd=3.91, min=1, max=15
+  columns present (no medication column?): ['name', 'sex', 'age', 'scan_date', 'mmse', 'n_timepoints', 'disease_duration', 'H_Y', 'group']
