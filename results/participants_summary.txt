@@ -1,0 +1,8 @@
+participants.csv: 83 subjects, columns: ['subject_id', 'dataset', 'group', 'label', 'age', 'sex', 'hy', 'n_bold', 't1_file', 'bold_files', 'updrs_motor_on', 'updrs_motor_off', 'treatment_text', 'mmse', 'disease_duration']
+
+NEUROCON HC: subjects=16, scans=31, age=67.62+-11.89, male=4 (25%)
+NEUROCON PD: subjects=27, scans=54, age=68.70+-10.55, male=17 (63%)
+TaoWu HC: subjects=20, scans=20, age=64.75+-5.58, male=12 (60%)
+TaoWu PD: subjects=20, scans=20, age=65.20+-4.42, male=11 (55%)
+
+PROBLEMS: none
