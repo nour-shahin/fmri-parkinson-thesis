@@ -1,0 +1,42 @@
+A. CLASS BALANCE AND MAJORITY-CLASS RATE (a model must beat this)
+  NEUROCON: subjects PD=27, HC=16, majority rate=0.628 | scans PD=54, HC=31, majority rate=0.635
+  TaoWu: subjects PD=20, HC=20, majority rate=0.500 | scans PD=20, HC=20, majority rate=0.500
+  ALL (pooled): subjects PD=47, HC=36, majority rate=0.566 | scans PD=74, HC=51, majority rate=0.592
+  A dummy classifier has balanced accuracy 0.50 in every case.
+
+B. AGE AND SEX AS CONFOUNDS (PD vs HC)
+  NEUROCON: age median PD=68.0, HC=72.5, Mann-Whitney p=0.990 -> ok (p >= 0.05)
+  NEUROCON: sex [M,F] PD=[17, 10], HC=[4, 12], Fisher p=0.027 -> FLAG (p < 0.05)
+  TaoWu: age median PD=64.0, HC=63.5, Mann-Whitney p=0.597 -> ok (p >= 0.05)
+  TaoWu: sex [M,F] PD=[11, 9], HC=[12, 8], Fisher p=1.000 -> ok (p >= 0.05)
+  ALL (pooled): age median PD=66.0, HC=64.0, Mann-Whitney p=0.493 -> ok (p >= 0.05)
+  ALL (pooled): sex [M,F] PD=[28, 19], HC=[16, 20], Fisher p=0.190 -> ok (p >= 0.05)
+
+C. DATASET (= SCANNER, SITE) VERSUS DIAGNOSIS AND COVARIATES
+  Subjects per dataset and group:
+  group     HC  PD
+  dataset         
+  NEUROCON  16  27
+  TaoWu     20  20
+  PD share differs between datasets? Fisher p=0.273 -> ok (p >= 0.05)
+  Accuracy of 'predict each dataset's majority class' = 0.566 (pooled majority rate = 0.566)
+  Age PD: NEUROCON median=68.0, TaoWu median=64.0, p=0.103 -> ok (p >= 0.05)
+  Age HC: NEUROCON median=72.5, TaoWu median=63.5, p=0.407 -> ok (p >= 0.05)
+  From the sidecars and tables: TR 3.48 s vs 2 s, 137 vs 239 volumes, 1.5T vs 3T, so a pooled model could learn the dataset. Whether features predict the dataset is tested in Phases 4-5.
+
+D. EVALUATION FEASIBILITY
+  Stratified 5-fold on all subjects: about 7.2 HC and 9.4 PD per test fold
+  Stratified 10-fold on all subjects: about 3.6 HC and 4.7 PD per test fold
+  Train NEUROCON (PD=27, HC=16) -> test TaoWu (PD=20, HC=20), test majority rate=0.500
+  Train TaoWu (PD=20, HC=20) -> test NEUROCON (PD=27, HC=16), test majority rate=0.628
+  Subjects with more than one scan: 42 (all NEUROCON). Split by SUBJECT, never by scan.
+
+E. CLINICAL STATE OF THE PD GROUP
+  NEUROCON: H&Y {1.0: 2, 1.5: 2, 2.0: 21, 2.5: 2}
+  TaoWu: H&Y {1.0: 5, 1.5: 2, 2.0: 7, 2.5: 5, 3.0: 1}
+  NEUROCON UPDRS motor ON mean=9.22, OFF mean=28.33
+  Tao Wu disease duration mean=5.40 years (range 1 to 15)
+  No prodromal, drug-naive or longitudinal participants in either set.
+
+F. NOT CHECKABLE YET (later phases)
+  Head motion (Phase 3), scanner predictability from features (Phases 4-5), medication at scan time (not stated for either set).
