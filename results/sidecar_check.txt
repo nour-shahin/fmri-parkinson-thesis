@@ -1,0 +1,32 @@
+== NEUROCON / T1w: 43 sidecars
+  RepetitionTime: present in 43/43  values: 1.94
+  SliceTiming: present in 0/43
+  PhaseEncodingDirection: present in 0/43
+  EchoTime: present in 0/43
+  FlipAngle: present in 0/43
+  MagneticFieldStrength: present in 0/43
+  SliceThickness: present in 0/43
+== NEUROCON / rest: 85 sidecars
+  RepetitionTime: present in 85/85  values: 3.48
+  SliceTiming: present in 0/85
+  PhaseEncodingDirection: present in 0/85
+  EchoTime: present in 85/85  values: 0.05
+  FlipAngle: present in 85/85  values: 90
+  MagneticFieldStrength: present in 0/85
+  SliceThickness: present in 0/85
+== TaoWu / T1w: 40 sidecars
+  RepetitionTime: present in 40/40  values: 2.53
+  SliceTiming: present in 0/40
+  PhaseEncodingDirection: present in 0/40
+  EchoTime: present in 0/40
+  FlipAngle: present in 0/40
+  MagneticFieldStrength: present in 0/40
+  SliceThickness: present in 0/40
+== TaoWu / rest: 40 sidecars
+  RepetitionTime: present in 40/40  values: 2
+  SliceTiming: present in 0/40
+  PhaseEncodingDirection: present in 0/40
+  EchoTime: present in 40/40  values: 0.05
+  FlipAngle: present in 40/40  values: 90
+  MagneticFieldStrength: present in 0/40
+  SliceThickness: present in 0/40
