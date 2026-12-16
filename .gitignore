@@ -1,5 +1,6 @@
 data/*
 !data/dataset_inventory.csv
-.venv/license.txt
+.venv/
 
 license.txt
+!data/README.md
