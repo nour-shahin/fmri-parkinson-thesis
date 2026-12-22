@@ -1,0 +1,14 @@
+QC summary (numeric rules only; visual checks not included)
+Rules: scrub FD > 0.5 mm; exclude scan if mean FD > 0.3 mm or < 240 s kept
+Scans in table: 2; subjects: 1
+
+Per site and group:
+  neurocon HC: 2 scans, 1 subjects; mean FD median 0.070 mm (IQR 0.068 to 0.071); high-motion share median 0.007; scans failing mean FD 0, failing minimum data 0, excluded by numeric rule 0
+
+Subjects with at least one scan passing the numeric rules (class balance after numeric rules):
+  neurocon: 1 subjects, HC 1; majority-class rate 1.000
+  pooled: 1 subjects, HC 1; majority-class rate 1.000
+  Subjects with no passing scan: 0
+
+Motion, PD versus HC within site (subject-level mean FD, Mann-Whitney U, two-sided):
+  neurocon: not enough subjects yet (PD 0, HC 1)
