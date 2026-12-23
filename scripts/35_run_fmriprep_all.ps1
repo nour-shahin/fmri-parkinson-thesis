@@ -12,8 +12,9 @@ Run from the project folder in a plain PowerShell window:
   powershell -ExecutionPolicy Bypass -File scripts\35_run_fmriprep_all.ps1 -Dataset neurocon
   powershell -ExecutionPolicy Bypass -File scripts\35_run_fmriprep_all.ps1 -Dataset taowu -OutRoot E:\thesis-derivatives
 
-To stop safely: wait for a subject to finish, or close the window and start again later
-(the interrupted subject is simply redone). Do not delete data\work by hand; see the note in the plan.
+To pause safely: create the file data\STOP from a second window (New-Item data\STOP). The script
+stops after the subject that is running. Delete data\STOP (Remove-Item data\STOP) before starting again.
+Finished subjects are always skipped; an interrupted subject is redone. Do not delete data\work by hand.
 Use -Max 2 to test the script on two subjects first.
 #>
 param(
@@ -66,6 +67,14 @@ foreach ($s in $order) {
     if ($Max -gt 0 -and $doneNow -ge $Max) { break }
     $marker = Join-Path $out ".done-$s"
     if (Test-Path $marker) { $skipped++; continue }
+
+    # graceful pause: create the file data\STOP (for example: New-Item data\STOP) and the script
+    # stops after the subject that is running now. Delete data\STOP before the next start.
+    if (Test-Path (Join-Path $proj "data\STOP")) {
+        $msg = "{0} | PAUSED by data\STOP before sub-{1}" -f (Get-Date -Format "yyyy-MM-dd HH:mm"), $s
+        Add-Content $log $msg; Write-Host $msg
+        break
+    }
 
     $freeOut = FreeGB $out
     $freeWork = FreeGB $workRoot
