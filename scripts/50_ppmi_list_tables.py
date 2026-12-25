@@ -3,6 +3,7 @@ r"""List the PPMI tables in data/ppmi (names, size and column names only; no par
 For every .csv file found below data/ppmi (including unzipped sub-folders) it prints:
     path, number of rows, number of columns, and the column names
 (only the first 60 column names for very wide tables, plus the total count).
+Excel files (.xlsx) are opened read-only: every sheet is listed with its column names (header row only).
 Other file types are listed by name and size only.
 
 Run from the project folder:
@@ -38,6 +39,22 @@ for p in sorted(ROOT.rglob("*")):
         more = f" ... (+{len(header) - MAX_COLS} more)" if len(header) > MAX_COLS else ""
         lines.append(f"{rel}: {n_rows} rows, {len(header)} columns")
         lines.append("    columns: " + ", ".join(shown) + more)
+    elif p.suffix.lower() == ".xlsx":
+        try:
+            from openpyxl import load_workbook
+            wb = load_workbook(p, read_only=True, data_only=True)
+            for ws in wb.worksheets:
+                header = next(ws.iter_rows(min_row=1, max_row=1, values_only=True), ())
+                header = [str(h) for h in header if h is not None]
+                shown = header[:MAX_COLS]
+                more = f" ... (+{len(header) - MAX_COLS} more)" if len(header) > MAX_COLS else ""
+                lines.append(f"{rel} [sheet: {ws.title}]: {len(header)} columns")
+                lines.append("    columns: " + ", ".join(shown) + more)
+            wb.close()
+        except ImportError:
+            lines.append(f"{rel}: .xlsx not read (run: pip install openpyxl)")
+        except Exception as e:
+            lines.append(f"{rel}: could not read ({type(e).__name__})")
     else:
         lines.append(f"{rel}: {p.suffix.lower() or 'no extension'}, {p.stat().st_size} bytes (not read)")
 

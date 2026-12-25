@@ -1,0 +1,244 @@
+clinical\Code_List_-__Annotated__24Dec2026.csv: 11442 rows, 5 columns
+    columns: MOD_NAME, ITM_NAME, CODE, DECODE, MAPPING_NOTES
+clinical\Code_List_-_Harmonized_24Dec2026.csv: 11442 rows, 4 columns
+    columns: MOD_NAME, ITM_NAME, CODE, DECODE
+clinical\Data_Dictionary_-_Harmonized_24Dec2026.csv: 8380 rows, 9 columns
+    columns: MOD_NAME, ITM_NAME, PAG_NAME, DSCR, ITM_TYPE, FLD_LEN, DECML, ITM_REQUIRED, ITM_UNIQUE
+clinical\Early_Imaging_Substudy_ECG_24Dec2026.csv: 40 rows, 18 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, EKGPERF, EKGTM, HR, PRINTRVL, QRS, QTINTRVL, QTC, QTCF, QTCB, EKGRSLT, ORIG_ENTRY, LAST_UPDATE
+clinical\Family_History_24Dec2026.csv: 9483 rows, 43 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, ANYFAMPD, BIOMOM, BIOMOMPD, BIODAD, BIODADPD, FULSIB, FULBRO, FULSIS, FULSIBPD, FULBROPD, FULSISPD, HAFSIB, PAHAFSIB, MAHAFSIB, HAFSIBPD, MAHAFSIBPD, PAHAFSIBPD, MAGPAR, MAGPARPD, MAGFATHPD, MAGMOTHPD, PAGPAR, PAGPARPD, PAGFATHPD, PAGMOTHPD, MATAU, MATAUPD, PATAU, PATAUPD, KIDSNUM, KIDSPD, DISFAMPD, MATCOUS, MATCOUSPD, PATCOUS, PATCOUSPD, ORIG_ENTRY, LAST_UPDATE
+clinical\Imaging\Dopamine_Imaging_24Dec2026.csv: 16425 rows, 17 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, OFF_SCHEDULE, DATSCAN, DATSCANTRC, PREVDATDT, SCNLOC, SCNINJCT, VSINTRPT, VSRPTELG, DIFFLOC, ORIG_ENTRY, LAST_UPDATE
+clinical\Imaging\FS7_APARC_CTH_24Dec2026.csv: 1716 rows, 72 columns
+    columns: PATNO, EVENT_ID, lh_bankssts, lh_caudalanteriorcingulate, lh_caudalmiddlefrontal, lh_cuneus, lh_entorhinal, lh_fusiform, lh_inferiorparietal, lh_inferiortemporal, lh_isthmuscingulate, lh_lateraloccipital, lh_lateralorbitofrontal, lh_lingual, lh_medialorbitofrontal, lh_middletemporal, lh_parahippocampal, lh_paracentral, lh_parsopercularis, lh_parsorbitalis, lh_parstriangularis, lh_pericalcarine, lh_postcentral, lh_posteriorcingulate, lh_precentral, lh_precuneus, lh_rostralanteriorcingulate, lh_rostralmiddlefrontal, lh_superiorfrontal, lh_superiorparietal, lh_superiortemporal, lh_supramarginal, lh_frontalpole, lh_temporalpole, lh_transversetemporal, lh_insula, lh_MeanThickness, rh_bankssts, rh_caudalanteriorcingulate, rh_caudalmiddlefrontal, rh_cuneus, rh_entorhinal, rh_fusiform, rh_inferiorparietal, rh_inferiortemporal, rh_isthmuscingulate, rh_lateraloccipital, rh_lateralorbitofrontal, rh_lingual, rh_medialorbitofrontal, rh_middletemporal, rh_parahippocampal, rh_paracentral, rh_parsopercularis, rh_parsorbitalis, rh_parstriangularis, rh_pericalcarine, rh_postcentral, rh_posteriorcingulate, rh_precentral ... (+12 more)
+clinical\Imaging\FS7_APARC_SA_24Dec2026.csv: 1716 rows, 72 columns
+    columns: PATNO, EVENT_ID, lh_bankssts, lh_caudalanteriorcingulate, lh_caudalmiddlefrontal, lh_cuneus, lh_entorhinal, lh_fusiform, lh_inferiorparietal, lh_inferiortemporal, lh_isthmuscingulate, lh_lateraloccipital, lh_lateralorbitofrontal, lh_lingual, lh_medialorbitofrontal, lh_middletemporal, lh_parahippocampal, lh_paracentral, lh_parsopercularis, lh_parsorbitalis, lh_parstriangularis, lh_pericalcarine, lh_postcentral, lh_posteriorcingulate, lh_precentral, lh_precuneus, lh_rostralanteriorcingulate, lh_rostralmiddlefrontal, lh_superiorfrontal, lh_superiorparietal, lh_superiortemporal, lh_supramarginal, lh_frontalpole, lh_temporalpole, lh_transversetemporal, lh_insula, lh_WhiteSurfArea, rh_bankssts, rh_caudalanteriorcingulate, rh_caudalmiddlefrontal, rh_cuneus, rh_entorhinal, rh_fusiform, rh_inferiorparietal, rh_inferiortemporal, rh_isthmuscingulate, rh_lateraloccipital, rh_lateralorbitofrontal, rh_lingual, rh_medialorbitofrontal, rh_middletemporal, rh_parahippocampal, rh_paracentral, rh_parsopercularis, rh_parsorbitalis, rh_parstriangularis, rh_pericalcarine, rh_postcentral, rh_posteriorcingulate, rh_precentral ... (+12 more)
+clinical\Imaging\FS7_ASEG_VOL_24Dec2026.csv: 1713 rows, 66 columns
+    columns: PATNO, EVENT_ID, Left_WM_hypointensities, Brain_Stem, Left_non_WM_hypointensities, Optic_Chiasm, Right_WM_hypointensities, BrainSegVol, Right_Lateral_Ventricle, CC_Central, 5th_Ventricle, Right_choroid_plexus, Right_Cerebellum_White_Matter, Left_vessel, Left_Cerebellum_Cortex, MaskVol_to_eTIV, MaskVol, TotalGrayVol, Left_choroid_plexus, Right_Inf_Lat_Vent, Left_Pallidum, Left_Thalamus, Right_VentralDC, rhCortexVol, Right_non_WM_hypointensities, BrainSegVol_to_eTIV, Right_Amygdala, Left_Amygdala, EstimatedTotalIntraCranialVol, 4th_Ventricle, Left_Inf_Lat_Vent, CortexVol, Right_Pallidum, lhCortexVol, CC_Anterior, CC_Posterior, Left_Accumbens_area, Right_vessel, Right_Cerebellum_Cortex, Left_Putamen, 3rd_Ventricle, non_WM_hypointensities, Right_Caudate, CC_Mid_Posterior, lhSurfaceHoles, Left_Hippocampus, Right_Hippocampus, Left_Caudate, rhCerebralWhiteMatterVol, Right_Putamen, WM_hypointensities, Right_Accumbens_area, rhSurfaceHoles, lhCerebralWhiteMatterVol, BrainSegVolNotVent, Left_Cerebellum_White_Matter, Left_VentralDC, SupraTentorialVolNotVent, CC_Mid_Anterior, SupraTentorialVol ... (+6 more)
+clinical\Imaging\Grey_Matter_Volume_24Dec2026.csv: 363 rows, 6 columns
+    columns: PATNO, EVENT_ID, IMAGEID, MRIDATE, GM_VOLUME, update_stamp
+clinical\Imaging\Magnetic_Resonance_Imaging__MRI__24Dec2026.csv: 14089 rows, 13 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, OFF_SCHEDULE, MRICMPLT, MRIWDTI, MRIWRSS, MRIRSLT, MRIRSSDF, ORIG_ENTRY, LAST_UPDATE
+clinical\Imaging\MRIQC_24Dec2026.csv: 1740 rows, 58 columns
+    columns: PATNO, EVENT_ID, cjv, cnr, efc, fber, rpve_csf, rpve_gm, rpve_wm, fwhm_avg, fwhm_x, fwhm_y, fwhm_z, summary_bg_k, summary_bg_mad, summary_bg_mean, summary_bg_median, summary_bg_n, summary_bg_p05, summary_bg_p95, summary_bg_stdv, summary_csf_k, summary_csf_mad, summary_csf_mean, summary_csf_median, summary_csf_n, summary_csf_p05, summary_csf_p95, summary_csf_stdv, summary_gm_k, summary_gm_mad, summary_gm_mean, summary_gm_median, summary_gm_n, summary_gm_p05, summary_gm_p95, summary_gm_stdv, summary_wm_k, summary_wm_mad, summary_wm_mean, summary_wm_median, summary_wm_n, summary_wm_p05, summary_wm_p95, summary_wm_stdv, icvs_csf, icvs_gm, icvs_wm, inu_med, inu_range, snr_csf, snr_gm, snr_total, snr_wm, snrd_csf, snrd_gm, snrd_total, snrd_wm
+clinical\Imaging\PPMI_DaTSCAN_SPECT_Preprocessing_Methods_v1.0_20250902.pdf: .pdf, 135783 bytes (not read)
+clinical\Imaging\PPMI_DaTSCAN_SPECT_Quantitative_Analysis_Methods_v1.0_20250902.pdf: .pdf, 230679 bytes (not read)
+clinical\Imaging\PPMI_DaTSCAN_SPECT_Visual_Interpretation_Methods_v1.0_20250902.pdf: .pdf, 163022 bytes (not read)
+clinical\Imaging\PPMI_MNI_Processing_analysis_ready_image_derived_phenotypes_Methods_20250129.pdf: .pdf, 199157 bytes (not read)
+clinical\Imaging\PPMI_README_SPECT_Quantitative_Analysis_Results_20250910.pdf: .pdf, 187879 bytes (not read)
+clinical\Imaging\PPMI_rs-fMRI_Data-and-Methods.zip: .zip, 227334 bytes (not read)
+clinical\Imaging\Xing_Core_Lab_-_DATSCAN_acquisition_metadata_24Dec2026.csv: 12230 rows, 12 columns
+    columns: PROTOCOL, PATNO, EVENT_ID, PREVIOUSLY_ACQUIRED, DATSCAN_LIGAND, DATSCAN_DATE, DATSCAN_START_TIME, DATSCAN_DATE_INJECTED, DATSCAN_TIME_INJECTED, DATSCAN_TOTAL_DOSE_CALC, DATSCAN_TOTAL_DOSE_UNIT, DATSCAN_IMAGE_ACCEPTABLE
+clinical\Imaging\Xing_Core_Lab_-_MRI_acquisition_metadata_24Dec2026.csv: 9008 rows, 11 columns
+    columns: PROTOCOL, PATNO, EVENT_ID, PREVIOUSLY_ACQUIRED, MRI_SCAN_DATE, MRI_SEQ_DTI, MRI_SEQ_RS, MRI_SEQ_T1_WEIGHTED, MRI_SEQ_T2_WEIGHTED, MRI_SEQ_NM_MT, MRI_IMAGE_ACCEPTABLE
+clinical\Imaging\Xing_Core_Lab_-_Quant_SBR_24Dec2026.csv: 11127 rows, 42 columns
+    columns: PROTOCOL, PATNO, EVENT_ID, PREVIOUSLY_ACQUIRED, DATSCAN_LIGAND, DATSCAN_DATE, DATSCAN_ANALYZED, DATSCAN_NOT_ANALYZED_REASON, DATSCAN_OTHER_SPECIFY, STRIATUM_REF_CWM, CAUDATE_REF_CWM, PUTAMEN_REF_CWM, PRECAUDATE_REF_CWM, POSCAUDATE_REF_CWM, PRECOMMISSURAL_PUTAMEN_REF_CWM, POSCOMMISSURAL_PUTAMEN_REF_CWM, PREDORSALPUTAMEN_REF_CWM, PREVENTRALPUTAMEN_REF_CWM, POSDORSALPUTAMEN_REF_CWM, POSVENTRALPUTAMEN_REF_CWM, STRIATUM_L_REF_CWM, CAUDATE_L_REF_CWM, PUTAMEN_L_REF_CWM, PRECAUDATE_L_REF_CWM, POSCAUDATE_L_REF_CWM, PRECOMMISSURAL_PUTAMEN_L_REF_CWM, POSCOMMISSURAL_PUTAMEN_L_REF_CWM, PREDORSALPUTAMEN_L_REF_CWM, PREVENTRALPUTAMEN_L_REF_CWM, POSDORSALPUTAMEN_L_REF_CWM, POSVENTRALPUTAMEN_L_REF_CWM, STRIATUM_R_REF_CWM, CAUDATE_R_REF_CWM, PUTAMEN_R_REF_CWM, PRECAUDATE_R_REF_CWM, POSCAUDATE_R_REF_CWM, PRECOMMISSURAL_PUTAMEN_R_REF_CWM, POSCOMMISSURAL_PUTAMEN_R_REF_CWM, PREDORSALPUTAMEN_R_REF_CWM, PREVENTRALPUTAMEN_R_REF_CWM, POSDORSALPUTAMEN_R_REF_CWM, POSVENTRALPUTAMEN_R_REF_CWM
+clinical\Imaging\Xing_Core_Lab_-_Visual_Read_24Dec2026.csv: 2334 rows, 5 columns
+    columns: PROTOCOL, PATNO, DATSCAN_LIGAND, DATSCAN_VISINTRP, DATSCAN_DATE
+clinical\Medical\Adverse_Event_In-Clinic_Assessment_24Dec2026.csv: 16712 rows, 13 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, CLNCONDCTVIS, ASTYN, AERPRT, CONDLP, CONDSKBIO, CONDDOP, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Adverse_Event_Telephone_Assessment_24Dec2026.csv: 36951 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, CNTACTYN, CNTRSN, NCNTCTYN, CONDCTVIS, TELAERPT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\AV-133_Prodromal_Substudy_Adverse_Event_In-Clinic_Assessment_24Dec2026.csv: 154 rows, 11 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, PICLNCONDCTVIS, PIASTYN, PIAERPRT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\AV-133_Prodromal_Substudy_Adverse_Event_Telephone_Assessment_24Dec2026.csv: 152 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, PICONDCTVIS, PICNTACTYN, PICNTRSN, PITELAERPT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\AV-133_Prodromal_Substudy_Pregnancy_Test_24Dec2026.csv: 150 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, PREGAPPL, UPREGPRF, UPRGRSLT, UPRGCNBF, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\C05-05_PET_Imaging_Substudy_Adverse_Event_In-Clinic_Assessment_24Dec2026.csv: 10 rows, 11 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, C05CLNCONDCTVIS, C05ASTYN, C05AERPRT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\C05-05_PET_Imaging_Substudy_Adverse_Event_Telephone_Assessment_24Dec2026.csv: 10 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, C05CONDCTVIS, C05CNTACTYN, C05CNTRSN, C05TELAERPT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\C05-05_PET_Imaging_Substudy_Pregnancy_Test_24Dec2026.csv: 10 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, PREGAPPL, UPREGPRF, UPRGRSLT, UPRGCNBF, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Clinical_Diagnosis_24Dec2026.csv: 20873 rows, 10 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, NEWDIAG, DIAGSINLV, DIAGDT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Clinical_Global_Impression__CGI__-_Investigator_24Dec2026.csv: 10589 rows, 8 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, INVESTAST, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Concomitant_Medication_Log_24Dec2026.csv: 70303 rows, 22 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, CMTRT, CMDOSE, CMDOSU, CMDOSFRQ, ROUTE, STARTDT, STOPDT, ONGOING, CMINDC, CMINDC_TEXT, TOTDDOSE, RECNO, SEQNO1, SEQNO2, WHODRUG, EXCLMED, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Determination_of_Freezing_and_Falls_24Dec2026.csv: 15422 rows, 25 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, PTCGBOTH, FRZGT1W, FLNFR1W, FRZGT12M, FLNFR12M, INJFRHIP, INJFRUE, INJFRSKL, INJFROTH, HINJNOLC, HINJLOC2, INJSTCH, INJOTH, FLLDRVIS, FLLERVIS, FLLHOSP, FLLSURG, FLLINST, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\DPA-714_PET_Imaging_Substudy_Adverse_Event_In-Clinic_Assessment_24Dec2026.csv: 66 rows, 11 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, DPACONDCTVIS, DPAASTYN, DPAAERPRT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\DPA-714_PET_Imaging_Substudy_Adverse_Event_Telephone_Assessment_24Dec2026.csv: 66 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, DPACONDCTVIS, DPACNTACTYN, DPACNTRSN, DPATELAERPT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\DPA-714_PET_Imaging_Substudy_Genetic_Testing_for_TSPO_Gene_24Dec2026.csv: 111 rows, 11 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, GENETEST, VISDT, GENETESTTM, PREVTESTDT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Dual_PET_AV-133_in_PD_Imaging_Substudy_Pregnancy_Test_24Dec2026.csv: 31 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, PREGAPPL, UPREGPRF, UPRGRSLT, UPRGCNBF, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Dual_PET_AV-133_in_PI_Substudy_AE_Telephone_Assessment_24Dec2026.csv: 26 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, DPPROCONDCTVIS, DPPROCNTACTYN, DPPROCNTRSN, DPPROTELAERPT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Dual_PET_AV-133_PD_Imaging_Substdy_AE_In-Clinic_Assessment_24Dec2026.csv: 33 rows, 11 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, AVCLNCONDCTVIS, AVASTYN, AVAERPRT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Dual_PET_AV133_in_PD_Imag_Substudy_AE_Telephone_Assessment_24Dec2026.csv: 33 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, DPPDCONDCTVIS, DPPDCNTACTYN, DPPDCNTRSN, DPPDTELAERPT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Dual_PET_AV133_PI_Substdy_AE_In-Clinic_Assessment_24Dec2026.csv: 26 rows, 11 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, AVCLNCONDCTVIS, AVASTYN, AVAERPRT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Dual_PET_DPA-714_Imaging_Substudy_Adverse_Event_Telephone_Assess_24Dec2026.csv: 10 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, DPDPACONDCTVIS, DPDPACNTACTYN, DPDPACNTRSN, DPDPATELAERPRT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Dual_PET_DPA-714_Imaging_Substudy_AE_In-Clinic_Assessment_24Dec2026.csv: 10 rows, 11 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, DPDPACONDCTVIS, DPDPAASTYN, DPDPAAERPRT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Early_Imaging_Adverse_Event_In-Clinic_Assessment_24Dec2026.csv: 34 rows, 11 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, AVCLNCONDCTVIS, AVASTYN, AVAERPRT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Early_Imaging_Adverse_Event_Telephone_Assessment_24Dec2026.csv: 118 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, CNTACTYN, CNTRSN, AVCONDCTVIS, TELAERPT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Early_Imaging_Pregnancy_Test_24Dec2026.csv: 119 rows, 13 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, PREGAPPL, SPRGCNNEGBF, UPREGPRF, UPRGCNBF, UPRGRSLT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Early_Imaging_Report_of_Pregnancy_24Dec2026.csv: 0 rows, 10 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, PREG30AV, PREGWHO, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Early_Imaging_Substudy_ECG_24Dec2026.csv: 40 rows, 18 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, EKGPERF, EKGTM, HR, PRINTRVL, QRS, QTINTRVL, QTC, QTCF, QTCB, EKGRSLT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Early_Intervention_Trials_Survey_24Dec2026.csv: 985 rows, 73 columns
+    columns: PATNO, EVENT_ID, MODIFIED_AT, CREATED_AT, RESPONSE_STATUS, SURVEY_VERSION, FDRELPDDX, SMELLISSUES, RBDDX, DREAMENACT, PDGENE, PDDX, NUMMEDSPEC, NUMRXMEDS, PPTCLINTRIAL, PPTDRUGTRIAL, MAXPPTTRIAL, RORKNOWN, RORINTEREST, RORNOBENEFIT, RORPRIVACY, RORDISCRIM, RORRELATIONSHIP, RORCOMPREHEND, RORFEAR, RORHELPLESS, RORSTRESS, RORBELIEFS, ROROTHER, PDTXTRIALKNOWN, LEARNPDTXTRIAL, INTPDTXTRIALPRE, MOTIVESLOWONSET, MOTIVEHELPSCI, MOTIVENEWTX, MOTIVEHELPFAMILY, MOTIVEHELPOTHERS, IMPACTRANDOM, IMPACT25PLACEBO, IMPACT50PLACEBO, IMPACTSELFINJ, IMPACTIV, IMPACTPILL, IMPACTHOMESITE, IMPACTNEWSITE, IMPACTFREQQ, IMPACTFREQM, IMPACTFREQHOME, IMPACTDISTLOCAL, IMPACTDIST3HR, IMPACTDISTOVN, IMPACTDISTAIR, IMPACTTEMPMILD, IMPACTCHRONMILD, IMPACTTEMPMOD, IMPACTCHRONMOD, EXPTNOEFFECT, EXPTPOSIMPACT, EXPTEARLYACCESS, EXPTNEWMED ... (+13 more)
+clinical\Medical\FD4_Tracer_Substudy_Adverse_Event_In-Clinic_Assessment_24Dec2026.csv: 16 rows, 11 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, FD4CLNCONDCTVIS, FD4ASTYN, FD4AERPRT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\FD4_Tracer_Substudy_Adverse_Event_Telephone_Assessment_24Dec2026.csv: 16 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, FD4CONDCTVIS, FD4CNTACTYN, FD4CNTRSN, FD4TELAERPT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\FD4_Tracer_Substudy_Pregnancy_Test_24Dec2026.csv: 15 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, PREGAPPL, UPREGPRF, UPRGRSLT, UPRGCNBF, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Features_of_Parkinsonism_24Dec2026.csv: 28915 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, FEATBRADY, FEATPOSINS, FEATRIGID, FEATTREMOR, PSGLVL, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Features_of_REM_Behavior_Disorder_24Dec2026.csv: 5928 rows, 13 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, RBDDIAG, RBDDISYDT, RBDDIDT, RBDPSG, RBDPSDT, PSGSOURCE, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Gait_Substudy_ActiGraph_LEAP_Assessment_24Dec2026.csv: 18 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, LEAPUSED, LEAPHAND, LEAPSERNUM, LEAPSTARTDT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Gait_Substudy_Adverse_Event_In-Clinic_Assessment_24Dec2026.csv: 540 rows, 11 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, GAITCONDCTVIS, AVASYN, AVAERPT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Gait_Substudy_Adverse_Event_Telephone_Assessment_24Dec2026.csv: 530 rows, 11 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, CNTACTYN, CNTRSN, TELAERPT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\General_Physical_Exam_24Dec2026.csv: 81754 rows, 10 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, PESEQ, PECAT, ABNORM, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Initiation_of_Dopaminergic_Therapy_24Dec2026.csv: 12844 rows, 8 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, DOPTHERST, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\LEDD_Concomitant_Medication_Log_24Dec2026.csv: 10527 rows, 15 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, LEDTRT, TOTDDA, LEDDSTRMG, LEDDOSSTR, LEDDOSE, LEDDOSFRQ, STARTDT, STOPDT, LEDD, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Medical_Conditions_Log_24Dec2026.csv: 41119 rows, 14 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, RESYR, MHDIAGYR, MHCAT, MHHX, MHDIAGDT, RESOLVD, RESDT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\MNI1008_PET_Imag_Substdy_AE_In-Clinic_Assessment_24Dec2026.csv: 6 rows, 11 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, MNICONDCTVIS, AVASYN, AVAERPT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\MNI1008_PET_Imag_Substdy_AE_Telephone_Assessment_24Dec2026.csv: 6 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, PICONDCTVIS, CNTACTYN, CNTRSN, TELAERPT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\MNI1008_PET_Imaging_Substudy_Pregnancy_Test_24Dec2026.csv: 6 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, PREGAPPL, UPREGPRF, UPRGCNBF, UPRGRSLT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\NX_PI-2620_Tau_Imaging_Substudy_AE_In-Clinic_Assessment_24Dec2026.csv: 33 rows, 11 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, NXTAUCLNCONDCTVIS, NXTAUAEYN, NXTAUAERPT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\NX_PI-2620_Tau_Imaging_Substudy_AE_Telephone_Assessment_24Dec2026.csv: 33 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, PICONDCTVIS, CNTACTYN, CNTRSN, TELAERPT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\NX_PI-2620_Tau_Imaging_Substudy_Pregnancy_Test_24Dec2026.csv: 25 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, PREGAPPL, PREGPERF, PREGRSLT, PREGBFPI, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Other_Clinical_Features_24Dec2026.csv: 28991 rows, 43 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, FEATACTTRM, FEATALCREP, FEATALNLMB, FEATANTCOL, FEATANXITY, FEATAPATHY, FEATBWLDYS, FEATCLRLEV, FEATCOGFLC, FEATCRTSNS, FEATDCRARM, FEATDELHAL, FEATDEPRES, FEATDIMOLF, FEATDYSART, FEATDYSKIN, FEATDYSPHG, FEATDYSTNA, FEATGZEPAL, FEATINSPST, FEATLMBAPX, FEATMCRGRA, FEATMTRFLC, FEATMYCLNS, FEATNEURSS, FEATNOLEVO, FEATPOSHYP, FEATPST3YR, FEATPYRTCT, FEATSBDERM, FEATSEXDYS, FEATSHGAIT, FEATSTPPOS, FEATSUGRBD, FEATURNDYS, FEATWDGAIT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Participant_Global_Impression__PGI__24Dec2026.csv: 10549 rows, 8 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, PGIAST, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\PD_Diagnosis_History_24Dec2026.csv: 2277 rows, 15 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, SXDT, PDDXDT, DXTREMOR, DXRIGID, DXBRADY, DXPOSINS, DXOTHSX, DOMSIDE, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Pregnancy_Test_24Dec2026.csv: 953 rows, 13 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, PREGPERF, PREGRSLT, PREGPRI, PREGSPRI, CRLACTAT, PREGAPPL, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Primary_Research_Diagnosis_24Dec2026.csv: 31443 rows, 16 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, PRIMDIAG, DXLVL, BIORV, ASYNSAA, DATSCAN, UPSIT, UPDRS3, OTHBIO, KBIAFCT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Procedure_for_PD_Log_24Dec2026.csv: 234 rows, 11 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, PDSURGDT, PDSURGTP, PDSRGTPC, PDSURGSD, PDSRGLOC, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Report_of_Pregnancy_24Dec2026.csv: 6 rows, 9 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, PREGWHO, PREG30DAT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\ST-Direct_High_Interest_Questions_24Dec2026.csv: 14970 rows, 8 columns
+    columns: PATNO, HIQ1, HIQ2, HIQ3, HIQ4, HIQ5, HIQ6, HIQ7
+clinical\Medical\SV2A_PET_Imaging_Substudy_Adverse_Event_In-Clinic_Assessment_24Dec2026.csv: 18 rows, 11 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, SV2ACLNCONDCTVIS, SV2AASTYN, SV2AAERPRT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\SV2A_PET_Imaging_Substudy_Adverse_Event_Telephone_Assessment_24Dec2026.csv: 18 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, SV2ACONDCTVIS, SV2ACNTACTYN, SV2ACNTRSN, SV2ATELAERPT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\SV2A_PET_Imaging_Substudy_Pregnancy_Test_24Dec2026.csv: 15 rows, 11 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, PREGAPPL, UPREGPRF, UPRGRST, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Tau_Substudy_Adverse_Event_Telephone_Assessment_24Dec2026.csv: 21 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, PICONDCTVIS, CNTACTYN, CNTRSN, TELAERPT, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Tau_Substudy_Pregnancy_Test_24Dec2026.csv: 0 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, PREGAPPL, PREGPERF, PREGRSLT, PREGBFPI, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Tau_Substudy_Report_of_Pregnancy_24Dec2026.csv: 0 rows, 10 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, PREGWHO, PREG30PI, ORIG_ENTRY, LAST_UPDATE
+clinical\Medical\Vital_Signs_24Dec2026.csv: 34250 rows, 17 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, WGTKG, HTCM, TEMPC, BPARM, SYSSUP, DIASUP, HRSUP, SYSSTND, DIASTND, HRSTND, ORIG_ENTRY, LAST_UPDATE
+clinical\Motor___MDS-UPDRS\Gait_Data___Arm_swing__Axivity__24Dec2026.csv: 100 rows, 106 columns
+    columns: PATNO, VISNO, StartTime, StopTime, NumberofDays, ValidDays6HR, ValidDays12HR, NonWearDetected, UpSideDownDetected, PercentNight, NightTimeHr, PercentWalking, WalkingTime, PercentLying, LyingTime, PercentSitting, SittingTime, PercentStanding, StandingTime, PercentSedentary, SedentaryTime, PercentOther, OtherTime, MeanSVMDaymg, MeanSVMNightmg, SumSVMDaymg, SumSVMNightmg, PercentActiveDay, PercentActiveNight, x_5_10Sec, x_10_20Sec, x_20_30Sec, x_30_60Sec, x_60_120Sec, x__120Sec, StepCount, NumberOfNappingBouts, MeanNapBoutmin, TotalNapTimemin, ActualNightTimehr, WakeTimeNightminutes, PercentWakeNight, NumWalkBoutsNight, WalkTimeNightminutes, PercentWalkNight, NumberOfRotations, TimeOfRotationsec, DegreesOfRotationdeg, VelocityOfRotationdegsec, NumberOfBouts, ActivityLevel, CadencetimeDomain, rmsV, rmsML, rmsAP, ampV, ampML, ampAP, wdV, wdML ... (+46 more)
+clinical\Motor___MDS-UPDRS\Gait_Data___Arm_swing__Opals__24Dec2026.csv: 292 rows, 60 columns
+    columns: PATNO, VISNO, INFODT, GAIT_SUBGROUP, SP_U, RA_AMP_U, LA_AMP_U, RA_STD_U, LA_STD_U, SYM_U, R_JERK_U, L_JERK_U, ASA_U, ASYM_IND_U, TRA_U, T_AMP_U, CAD_U, STR_T_U, STR_CV_U, STEP_REG_U, STEP_SYM_U, JERK_T_U, SP_DT, RA_AMP_DT, LA_AMP_DT, RA_STD_DT, LA_STD_DT, SYM_DT, R_JERK_DT, L_JERK_DT, ASA_DT, ASYM_IND_DT, TRA_DT, T_AMP_DT, CAD_DT, STR_T_DT, STR_CV_DT, STEP_REG_DT, STEP_SYM_DT, JERK_T_DT, SW_VEL_OP, SW_PATH_OP, SW_FREQ_OP, SW_JERK_OP, SW_VEL_CL, SW_PATH_CL, SW_FREQ_CL, SW_JERK_CL, TUG1_DUR, TUG1_STEP_NUM, TUG1_STRAIGHT_DUR, TUG1_TURNS_DUR, TUG1_STEP_REG, TUG1_STEP_SYM, TUG2_DUR, TUG2_STEP_NUM, TUG2_STRAIGHT_DUR, TUG2_TURNS_DUR, TUG2_STEP_REG, TUG2_STEP_SYM
+clinical\Motor___MDS-UPDRS\Gait_Substudy_Gait_Mobility_Assessment_and_Measurement_24Dec2026.csv: 553 rows, 26 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, AXIVITYUSED, AXIVITYDT, AXIVITYUP, AXIVITYUPDT, OPALUSED, RARMLEN, LARMLEN, RLEGLEN, LLEGLEN, GAITASTCMPLT, GAITASTTM, GAITTUG1, GAITTUG2, GAITASTUS, GAITASTDUAL, GAITASTSUBS, GAITASTMIS, GAITASTTRANSDT, ORIG_ENTRY, LAST_UPDATE
+clinical\Motor___MDS-UPDRS\MDS-UPDRS_Part_I_24Dec2026.csv: 34917 rows, 15 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, NUPSOURC, NP1COG, NP1HALL, NP1DPRS, NP1ANXS, NP1APAT, NP1DDS, NP1RTOT, ORIG_ENTRY, LAST_UPDATE
+clinical\Motor___MDS-UPDRS\MDS-UPDRS_Part_I_Patient_Questionnaire_24Dec2026.csv: 40622 rows, 16 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, NUPSOURC, NP1SLPN, NP1SLPD, NP1PAIN, NP1URIN, NP1CNST, NP1LTHD, NP1FATG, NP1PTOT, ORIG_ENTRY, LAST_UPDATE
+clinical\Motor___MDS-UPDRS\MDS-UPDRS_Part_III_24Dec2026.csv: 41406 rows, 65 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, PDTRTMNT, PDSTATE, HRPOSTMED, HRDBSON, HRDBSOFF, PDMEDYN, DBSYN, ONOFFORDER, OFFEXAM, OFFNORSN, DBSOFFYN, DBSOFFTM, ONEXAM, ONNORSN, HIFUYN, DBSONYN, DBSONTM, PDMEDDT, PDMEDTM, EXAMDT, EXAMTM, NP3SPCH, NP3FACXP, NP3RIGN, NP3RIGRU, NP3RIGLU, NP3RIGRL, NP3RIGLL, NP3FTAPR, NP3FTAPL, NP3HMOVR, NP3HMOVL, NP3PRSPR, NP3PRSPL, NP3TTAPR, NP3TTAPL, NP3LGAGR, NP3LGAGL, NP3RISNG, NP3GAIT, NP3FRZGT, NP3PSTBL, NP3POSTR, NP3BRADY, NP3PTRMR, NP3PTRML, NP3KTRMR, NP3KTRML, NP3RTARU, NP3RTALU, NP3RTARL, NP3RTALL, NP3RTALJ, NP3RTCON, NP3TOT ... (+5 more)
+clinical\Motor___MDS-UPDRS\MDS-UPDRS_Part_IV__Motor_Complications_24Dec2026.csv: 11652 rows, 23 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, NP4WDYSK, NP4WDYSKDEN, NP4WDYSKNUM, NP4WDYSKPCT, NP4DYSKI, NP4OFF, NP4OFFDEN, NP4OFFNUM, NP4OFFPCT, NP4FLCTI, NP4FLCTX, NP4DYSTN, NP4DYSTNDEN, NP4DYSTNNUM, NP4DYSTNPCT, NP4TOT, ORIG_ENTRY, LAST_UPDATE
+clinical\Motor___MDS-UPDRS\MDS_UPDRS_Part_II__Patient_Questionnaire_24Dec2026.csv: 40623 rows, 22 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, NUPSOURC, NP2SPCH, NP2SALV, NP2SWAL, NP2EAT, NP2DRES, NP2HYGN, NP2HWRT, NP2HOBB, NP2TURN, NP2TRMR, NP2RISE, NP2WALK, NP2FREZ, NP2PTOT, ORIG_ENTRY, LAST_UPDATE
+clinical\Motor___MDS-UPDRS\Modified_Schwab___England_Activities_of_Daily_Living_24Dec2026.csv: 33671 rows, 8 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, MSEADLG, ORIG_ENTRY, LAST_UPDATE
+clinical\Motor___MDS-UPDRS\Neuro_QoL__Lower_Extremity_Function__Mobility__-_Short_Form_24Dec2026.csv: 15391 rows, 15 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, NQMOB37, NQMOB30, NQMOB26, NQMOB32, NQMOB25, NQMOB33, NQMOB31, NQMOB28, ORIG_ENTRY, LAST_UPDATE
+clinical\Motor___MDS-UPDRS\Neuro_QoL__Upper_Extremity_Function_-_Short_Form_24Dec2026.csv: 15389 rows, 15 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, NQUEX29, NQUEX20, NQUEX44, NQUEX36, NQUEX30, NQUEX28, NQUEX33, NQUEX37, ORIG_ENTRY, LAST_UPDATE
+clinical\Motor___MDS-UPDRS\Participant_Motor_Function_Questionnaire_24Dec2026.csv: 15006 rows, 19 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, CMPLBY2, TRBUPCHR, WRTSMLR, VOICSFTR, POORBAL, FTSTUCK, LSSXPRSS, ARMLGSHK, TRBBUTTN, SHUFFLE, MVSLOW, TOLDPD, ORIG_ENTRY, LAST_UPDATE
+clinical\Motor___MDS-UPDRS\PPMI_Methods_Gait_AM0180319.pdf: .pdf, 1010849 bytes (not read)
+clinical\Non-motor_Assessments\Benton_Judgement_of_Line_Orientation_24Dec2026.csv: 21007 rows, 43 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, BENTONVERSION, BJLOT1, BJLOT2, BJLOT3, BJLOT4, BJLOT5, BJLOT6, BJLOT7, BJLOT8, BJLOT9, BJLOT10, BJLOT11, BJLOT12, BJLOT13, BJLOT14, BJLOT15, BJLOT16, BJLOT17, BJLOT18, BJLOT19, BJLOT20, BJLOT21, BJLOT22, BJLOT23, BJLOT24, BJLOT25, BJLOT26, BJLOT27, BJLOT28, BJLOT29, BJLOT30, JLO_TOTRAW, JLO_TOTCALC, AGE_ASSESS_JLO, DVS_JLO_MSSA, DVS_JLO_MSSAE, ORIG_ENTRY, LAST_UPDATE
+clinical\Non-motor_Assessments\Clock_Drawing_24Dec2026.csv: 14902 rows, 18 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, CLCKPII, CLCK2HND, CLCKNMRK, CLCKNUIN, CLCKALNU, CLCKNUSP, CLCKNUED, CLCKTOT, AGE_ASSESS_CLCKDRAW, DVT_CLCKDRAW, DVZ_CLCKDRAW, ORIG_ENTRY, LAST_UPDATE
+clinical\Non-motor_Assessments\Epworth_Sleepiness_Scale_24Dec2026.csv: 23225 rows, 16 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, PTCGBOTH, ESS1, ESS2, ESS3, ESS4, ESS5, ESS6, ESS7, ESS8, ORIG_ENTRY, LAST_UPDATE
+clinical\Non-motor_Assessments\Hopkins_Verbal_Learning_Test_-_Revised_24Dec2026.csv: 21067 rows, 20 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, HVLTRT1, HVLTRT2, HVLTRT3, HVLTRDLY, HVLTREC, HVLTFPRL, HVLTFPUN, HVLTVRSN, AGE_ASSESS_HVLT, DVT_TOTAL_RECALL, DVT_DELAYED_RECALL, DVT_RETENTION, DVT_RECOG_DISC_INDEX, ORIG_ENTRY, LAST_UPDATE
+clinical\Non-motor_Assessments\Letter_-_Number_Sequencing_24Dec2026.csv: 21013 rows, 31 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, LNS1A, LNS1B, LNS1C, LNS2A, LNS2B, LNS2C, LNS3A, LNS3B, LNS3C, LNS4A, LNS4B, LNS4C, LNS5A, LNS5B, LNS5C, LNS6A, LNS6B, LNS6C, LNS7A, LNS7B, LNS7C, LNS_TOTRAW, AGE_ASSESS_LNS, DVS_LNS, ORIG_ENTRY, LAST_UPDATE
+clinical\Non-motor_Assessments\Lexical_Fluency_24Dec2026.csv: 14541 rows, 13 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, LXFLUEF, LXFLUEA, LXFLUES, AGE_ASSESS_FAS, DVS_FAS, DVT_FAS, ORIG_ENTRY, LAST_UPDATE
+clinical\Non-motor_Assessments\Modified_Boston_Naming_Test_24Dec2026.csv: 14266 rows, 13 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, MBSTNSCR, MBSTNCRC, MBSTNCRR, AGE_ASSESS_BNT, DVS_BNT, PCTL_BNT, ORIG_ENTRY, LAST_UPDATE
+clinical\Non-motor_Assessments\Modified_Semantic_Fluency_24Dec2026.csv: 21070 rows, 13 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, VLTANIM, VLTVEG, VLTFRUIT, AGE_ASSESS_SFTANIM, DVS_SFTANIM, DVT_SFTANIM, ORIG_ENTRY, LAST_UPDATE
+clinical\Non-motor_Assessments\Montreal_Cognitive_Assessment__MoCA__24Dec2026.csv: 21976 rows, 35 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, MCAALTTM, MCACUBE, MCACLCKC, MCACLCKN, MCACLCKH, MCALION, MCARHINO, MCACAMEL, MCAFDS, MCABDS, MCAVIGIL, MCASER7, MCASNTNC, MCAVFNUM, MCAVF, MCAABSTR, MCAREC1, MCAREC2, MCAREC3, MCAREC4, MCAREC5, MCADATE, MCAMONTH, MCAYR, MCADAY, MCAPLACE, MCACITY, MCATOT, ORIG_ENTRY, LAST_UPDATE
+clinical\Non-motor_Assessments\REM_Sleep_Behavior_Disorder_Screening_Questionnaire_24Dec2026.csv: 23236 rows, 29 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, PTCGBOTH, DRMVIVID, DRMAGRAC, DRMNOCTB, SLPLMBMV, SLPINJUR, DRMVERBL, DRMFIGHT, DRMUMV, DRMOBJFL, MVAWAKEN, DRMREMEM, SLPDSTRB, STROKE, HETRA, PARKISM, RLS, NARCLPSY, DEPRS, EPILEPSY, BRNINFM, CNSOTH, ORIG_ENTRY, LAST_UPDATE
+clinical\Non-motor_Assessments\Smell_and_Genetic_Testing_US_24Dec2026.csv: 4554 rows, 24 columns
+    columns: PATNO, MODIFIED_AT, CREATED_AT, RESPONSE_STATUS, SURVEY_VERSION, PDDX, PDDXYEAR, PDGENETEST, RBDDX, DREAMENACT, SMELLISSUES, FDRELPDDX, ASHKJEW, BASQUE, AFICBERB, DESCUNKDEC, RAWHITE, RAINDALS, RAHAWOPI, RABLACK, RAHISPLAT, RAASIAN, RAMIDEAST, RADEC
+clinical\Non-motor_Assessments\Symbol_Digit_Modalities_Test_24Dec2026.csv: 21013 rows, 12 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, SDMTOTAL, SDMTVRSN, AGE_ASSESS_SDM, DVSD_SDM, DVT_SDM, ORIG_ENTRY, LAST_UPDATE
+clinical\Non-motor_Assessments\Trail_Making_A_and_B_24Dec2026.csv: 14489 rows, 16 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, TMTACMPL, TMTASEC, TMTACORR, TMTBCMPL, TMTBSEC, TMTBCORR, AGE_ASSESS_TMT, DVZ_TMTA, DVZ_TMTB, ORIG_ENTRY, LAST_UPDATE
+clinical\Participant_Status_24Dec2026.csv: 9650 rows, 35 columns
+    columns: PATNO, COHORT, COHORT_DEFINITION, ENROLL_DATE, ENROLL_STATUS, STATUS_DATE, SCREENEDAM, ENROLL_AGE, INEXPAGE, AV133STDY, TAUSTDY, GAITSTDY, PISTDY, NXTAUSTDY, DPPDSTDY, DPPROSTDY, FD4STDY, DPASTDY, DPDPASTDY, GAITLEAPSTDY, MDGSTDY, MNISTDY, ALNSTDY, DATELIG, PPMI_ONLINE_ENROLL, ENRLPINK1, ENRLPRKN, ENRLSRDC, ENRLNORM, ENRLOTHGV, ENRLHPSM, ENRLRBD, ENRLLRRK2, ENRLSNCA, ENRLGBA
+clinical\PPMI_Curated_Data_Cut_Public_20261130.xlsx: .xlsx, 17561115 bytes (not read)
+clinical\Quick_Start\PPMI_Data_User_Guide_20260806.pdf: .pdf, 4278525 bytes (not read)
+clinical\Quick_Start\PPMI_Overview_Guide_20240918.pdf: .pdf, 791860 bytes (not read)
+clinical\Study_Enrollment\Early_Imaging_Documentation_of_Informed_Consent_24Dec2026.csv: 40 rows, 8 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, DOCCONSNTAV, ORIG_ENTRY, LAST_UPDATE
+clinical\Study_Enrollment\Early_Imaging_Eligibility_24Dec2026.csv: 87 rows, 18 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, SIGNCNST, AVCNSTDT, INEX1, INPREGNT, EXCARDDX, EXRXQTPRO, EXAVRX1MO, EXABCOND, INCNST, INPPMI2, ORIG_ENTRY, LAST_UPDATE
+clinical\Study_Enrollment\Early_Imaging_Screen_Fail_24Dec2026.csv: 2 rows, 10 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, RSNDEC, SCFAILRSN, ORIG_ENTRY, LAST_UPDATE
+clinical\Study_Enrollment\NX_PI-2620_Tau_Imaging_Substudy_Concl_of_Study_Participation_24Dec2026.csv: 9 rows, 10 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, WDDT, WDRSN, WDRSNPD, ORIG_ENTRY, LAST_UPDATE
+clinical\Study_Enrollment\NX_PI-2620_Tau_Imaging_Substudy_Doc_of_Informed_Consent_24Dec2026.csv: 22 rows, 8 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, DOCCNSNTNXTAU, ORIG_ENTRY, LAST_UPDATE
+clinical\Study_Enrollment\NX_PI-2620_Tau_Imaging_Substudy_Inclusion_Exclusion_Criteria_24Dec2026.csv: 22 rows, 20 columns
+    columns: REC_ID, PATNO, EVENT_ID, SUB_EVENT_ID, PAG_NAME, INFODT, INCMPL, INCNSNT, IN4585, INHC, INPD, INSAA, INTAU217, EXABCOND, EXMEDDAT, EXDAR6MO, EXABMRI, EXOTHRSN, ORIG_ENTRY, LAST_UPDATE
+clinical\Study_Enrollment\Participant_Inquiries_24Dec2026.csv: 7954 rows, 6 columns
+    columns: REC_ID, PATNO, CATEGORY, INQUIRY_DATE, STATUS, UPDATED_AT
+clinical\Subject_Demographics\Age_at_visit_24Dec2026.csv: 53516 rows, 3 columns
+    columns: PATNO, EVENT_ID, AGE_AT_VISIT
+clinical\Subject_Demographics\Cognitive_Activities_Testing_Participant_24Dec2026.csv: 1368 rows, 5 columns
+    columns: PATNO, CLIENT, LOE, LANGUAGE, SEX
+clinical\Subject_Demographics\Demographics_24Dec2026.csv: 9599 rows, 29 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, AFICBERB, ASHKJEW, BASQUE, BIRTHDT, SEX, CHLDBEAR, HOWLIVE, GAYLES, HETERO, BISEXUAL, PANSEXUAL, ASEXUAL, OTHSEXUALITY, HANDED, HISPLAT, RAASIAN, RABLACK, RAHAWOPI, RAINDALS, RANOS, RAWHITE, RAUNKNOWN, ORIG_ENTRY, LAST_UPDATE
+clinical\Subject_Demographics\Race_and_Ethnicity_Question_in_myPPMI_24Dec2026.csv: 11455 rows, 15 columns
+    columns: PATNO, EVENT_ID, MODIFIED_AT, CREATED_AT, RESPONSE_STATUS, SURVEY_VERSION, ASIAN, AFRICAN_AMERICAN, HISPANIC, INDIGENOUS, MIDDLE_EASTERN, NATIVE_HAWAIIAN, WHITE, NOT_LISTED, PREFER_NOT_TO_ANSWER
+clinical\Subject_Demographics\Socio-Economics_24Dec2026.csv: 9496 rows, 11 columns
+    columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, EDUCYRS, EducationCountry, EducationLevel, EDUCYRS_EQUIV, ORIG_ENTRY, LAST_UPDATE
+clinical\Subject_Demographics\ST-Direct_Demographics_24Dec2026.csv: 12730 rows, 13 columns
+    columns: PATNO, AFICBERB, ASHKJEW, BASQUE, BIRTHSEX, HISPLAT, RAASIAN, RABLACK, RADEC, RAHAWOPI, RAINDALS, RAWHITE, RUNK
+clinical\Subject_Demographics\Subject_Cohort_History_24Dec2026.csv: 935 rows, 3 columns
+    columns: PATNO, APPRDX, COHORT
