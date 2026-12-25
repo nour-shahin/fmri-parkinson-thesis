@@ -28,8 +28,6 @@ clinical\Imaging\PPMI_DaTSCAN_SPECT_Visual_Interpretation_Methods_v1.0_20250902.
 clinical\Imaging\PPMI_MNI_Processing_analysis_ready_image_derived_phenotypes_Methods_20250129.pdf: .pdf, 199157 bytes (not read)
 clinical\Imaging\PPMI_README_SPECT_Quantitative_Analysis_Results_20250910.pdf: .pdf, 187879 bytes (not read)
 clinical\Imaging\PPMI_rs-fMRI_Data-and-Methods.zip: .zip, 227334 bytes (not read)
-clinical\Imaging\rsfmri_info\__MACOSX\._PPMI_fs-fMRI_dataReport_spreadsheet_FINAL_20191121.xlsx: could not read (BadZipFile)
-clinical\Imaging\rsfmri_info\__MACOSX\._PPMI_Methods_rs-fMRI_Data_FINAL_2019_12_04.docx: .docx, 1336 bytes (not read)
 clinical\Imaging\rsfmri_info\PPMI_fs-fMRI_dataReport_spreadsheet_FINAL_20191121.xlsx [sheet: PPMI_rsfMRI_09052019]: 28 columns
     columns: ImageID, PATNO, Cohort, EVENT_ID, VisitCategory, MonthsSinceBL, MedUsage, HoursElapsed, TotalVolumes, MaxGS, MeanGS, MaxFD, MeanFD, OLVol_strict, %OL_strict, 40%OL_strict, 25%OL_strict, 10%OL_strict, OLVol_inter, %OL_inter, 40%OL_inter, 25%OL_inter, 10%OL_inter, OLVol_liberal, %OL_liberal, 40%OL_liberal, 25%OL_liberal, 10%OL_liberal
 clinical\Imaging\rsfmri_info\PPMI_fs-fMRI_dataReport_spreadsheet_FINAL_20191121.xlsx [sheet: Dictionary]: 4 columns
