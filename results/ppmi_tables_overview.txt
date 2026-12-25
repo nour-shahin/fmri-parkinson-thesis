@@ -28,6 +28,13 @@ clinical\Imaging\PPMI_DaTSCAN_SPECT_Visual_Interpretation_Methods_v1.0_20250902.
 clinical\Imaging\PPMI_MNI_Processing_analysis_ready_image_derived_phenotypes_Methods_20250129.pdf: .pdf, 199157 bytes (not read)
 clinical\Imaging\PPMI_README_SPECT_Quantitative_Analysis_Results_20250910.pdf: .pdf, 187879 bytes (not read)
 clinical\Imaging\PPMI_rs-fMRI_Data-and-Methods.zip: .zip, 227334 bytes (not read)
+clinical\Imaging\rsfmri_info\__MACOSX\._PPMI_fs-fMRI_dataReport_spreadsheet_FINAL_20191121.xlsx: could not read (BadZipFile)
+clinical\Imaging\rsfmri_info\__MACOSX\._PPMI_Methods_rs-fMRI_Data_FINAL_2019_12_04.docx: .docx, 1336 bytes (not read)
+clinical\Imaging\rsfmri_info\PPMI_fs-fMRI_dataReport_spreadsheet_FINAL_20191121.xlsx [sheet: PPMI_rsfMRI_09052019]: 28 columns
+    columns: ImageID, PATNO, Cohort, EVENT_ID, VisitCategory, MonthsSinceBL, MedUsage, HoursElapsed, TotalVolumes, MaxGS, MeanGS, MaxFD, MeanFD, OLVol_strict, %OL_strict, 40%OL_strict, 25%OL_strict, 10%OL_strict, OLVol_inter, %OL_inter, 40%OL_inter, 25%OL_inter, 10%OL_inter, OLVol_liberal, %OL_liberal, 40%OL_liberal, 25%OL_liberal, 10%OL_liberal
+clinical\Imaging\rsfmri_info\PPMI_fs-fMRI_dataReport_spreadsheet_FINAL_20191121.xlsx [sheet: Dictionary]: 4 columns
+    columns: Column name, Definition, Code, Decode
+clinical\Imaging\rsfmri_info\PPMI_Methods_rs-fMRI_Data_FINAL_2019_12_04.docx: .docx, 121601 bytes (not read)
 clinical\Imaging\Xing_Core_Lab_-_DATSCAN_acquisition_metadata_24Dec2026.csv: 12230 rows, 12 columns
     columns: PROTOCOL, PATNO, EVENT_ID, PREVIOUSLY_ACQUIRED, DATSCAN_LIGAND, DATSCAN_DATE, DATSCAN_START_TIME, DATSCAN_DATE_INJECTED, DATSCAN_TIME_INJECTED, DATSCAN_TOTAL_DOSE_CALC, DATSCAN_TOTAL_DOSE_UNIT, DATSCAN_IMAGE_ACCEPTABLE
 clinical\Imaging\Xing_Core_Lab_-_MRI_acquisition_metadata_24Dec2026.csv: 9008 rows, 11 columns
@@ -211,7 +218,12 @@ clinical\Non-motor_Assessments\Trail_Making_A_and_B_24Dec2026.csv: 14489 rows, 1
     columns: REC_ID, PATNO, EVENT_ID, PAG_NAME, INFODT, TMTACMPL, TMTASEC, TMTACORR, TMTBCMPL, TMTBSEC, TMTBCORR, AGE_ASSESS_TMT, DVZ_TMTA, DVZ_TMTB, ORIG_ENTRY, LAST_UPDATE
 clinical\Participant_Status_24Dec2026.csv: 9650 rows, 35 columns
     columns: PATNO, COHORT, COHORT_DEFINITION, ENROLL_DATE, ENROLL_STATUS, STATUS_DATE, SCREENEDAM, ENROLL_AGE, INEXPAGE, AV133STDY, TAUSTDY, GAITSTDY, PISTDY, NXTAUSTDY, DPPDSTDY, DPPROSTDY, FD4STDY, DPASTDY, DPDPASTDY, GAITLEAPSTDY, MDGSTDY, MNISTDY, ALNSTDY, DATELIG, PPMI_ONLINE_ENROLL, ENRLPINK1, ENRLPRKN, ENRLSRDC, ENRLNORM, ENRLOTHGV, ENRLHPSM, ENRLRBD, ENRLLRRK2, ENRLSNCA, ENRLGBA
-clinical\PPMI_Curated_Data_Cut_Public_20261130.xlsx: .xlsx, 17561115 bytes (not read)
+clinical\PPMI_Curated_Data_Cut_Public_20261130.xlsx [sheet: 20261130]: 226 columns
+    columns: SITE, PATNO, COHORT, subgroup, enroll_phase, enroll_source, analytic_subgroup, HIQ_RBD, study_status, Death_Status, age_death, Death_Date, NSD_Status, NSD_STAGE, NSD_Adjudicated, Clinical_Stage, PRIMDIAG, OTHNEURO, EVENT_ID, YEAR, visit_date, age, age_at_visit, SEX, EDUCYRS, race, HISPLAT, ASHKJEW, AFICBERB, BASQUE, fampd, fampd_bin, handed, howlive, sex_orient, BMI, agediag, ageonset, duration, duration_yrs, DOMSIDE, sym_tremor, sym_rigid, sym_brady, sym_posins, sym_other, sym_unknown, PDTRTMNT, LEDD, LEDD_ldopa, LEDD_agonist, LEDD_COMT, LEDD_MAOB, LEDD_aman, LEDD_apo, LEDD_other, age_datscan, age_LP, age_upsit, upsit ... (+166 more)
+clinical\PPMI_Curated_Data_Cut_Public_20261130.xlsx [sheet: Data dictionary]: 9 columns
+    columns: Category, Variable, Description, Code, Decode, Derived Variable, Original Variable(s), Original Dataset(s), Derivation Notes
+clinical\PPMI_Curated_Data_Cut_Public_20261130.xlsx [sheet: Information]: 2 columns
+    columns: Revision Notes, Date of Changes
 clinical\Quick_Start\PPMI_Data_User_Guide_20260806.pdf: .pdf, 4278525 bytes (not read)
 clinical\Quick_Start\PPMI_Overview_Guide_20240918.pdf: .pdf, 791860 bytes (not read)
 clinical\Study_Enrollment\Early_Imaging_Documentation_of_Informed_Consent_24Dec2026.csv: 40 rows, 8 columns
