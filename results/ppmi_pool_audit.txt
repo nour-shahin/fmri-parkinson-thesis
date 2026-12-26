@@ -1,0 +1,74 @@
+Images in the export: 5289; flagged resting-state by description: 4750; subjects with at least one: 1646
+Descriptions not flagged (top 8; check)
+Description
+NM-MT               171
+2D GRE_MT           169
+2D GRE-MT            56
+2D GRE MT MTC-NO     54
+DTI_revB0_AP         40
+DTI_B0_PA            28
+NM - MT               7
+2 NM-GRE              3
+
+Images matched to a visit by age (tolerance 0.35 y): 4465 of 4750
+
+1. Subjects with resting-state images, per cohort
+COHORT_DEFINITION
+Healthy Control          84
+Parkinson's Disease     543
+Prodromal              1005
+SWEDD                    14
+unknown                   0
+
+2. First resting-state scan: matched visit (rows, first 14) by cohort (columns)
+COHORT_DEFINITION  Healthy Control  Parkinson's Disease  Prodromal  SWEDD
+EVENT_ID                                                                 
+BL                              60                  353        712      2
+R01                              0                    0          2      0
+R06                              0                    0          2      0
+R08                              0                    1          0      0
+R10                              0                    0          1      0
+SC                               6                   40         76      0
+ST                               0                    3          0      0
+V01                              1                    0          0      0
+V02                              0                    4          0      0
+V04                              6                   64         61      3
+V05                              0                    1          0      1
+V06                              0                   50         42      8
+V07                              0                    1          0      0
+V10                              9                   22         85      0
+
+3. First scan at screening or baseline, per cohort
+COHORT_DEFINITION    Healthy Control  Parkinson's Disease  Prodromal  SWEDD
+baseline                                                                   
+first scan at SC/BL               66                  393        788      2
+first scan later                  18                  148        205     12
+
+4. PD participants: first scan timing (rows) by dopaminergic treatment at that visit, 0 = no, 1 = yes (columns)
+PDTRTMNT             0.0  1.0  missing
+baseline                              
+first scan at SC/BL  318   32       43
+first scan later      32  106       10
+
+5. Number of different visits with a resting-state image, per cohort
+COHORT_DEFINITION    visits
+Healthy Control      1          78
+                     2           6
+Parkinson's Disease  1         285
+                     2         143
+                     3          97
+                     4          16
+Prodromal            1         704
+                     2         180
+                     3          92
+                     4          17
+SWEDD                1          10
+                     2           4
+
+6. Prodromal participants (first scan matched to a visit): labels for a prediction task
+   participants: 993
+   already diagnosed with PD at or before the first scan (excluded from prediction): 43
+   later diagnosed with idiopathic PD AFTER the first scan (converters): 71
+   years from first scan to diagnosis: median 2.0, quartiles 1.0 to 3.0
+   no PD diagnosis recorded: 875; of these followed at least 2 years after the scan: 534, at least 4 years: 150, shorter than 2 years: 259
+
