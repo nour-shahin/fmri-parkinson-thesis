@@ -1,0 +1,63 @@
+Columns in the file (5): Subject ID, Sex, Age, Description, Type
+Rows (images): 5289
+
+Detected: subject=Subject ID, group=None, visit=None, description=Description, date=None, type=Type
+
+Unique subjects in the file: 1933
+
+1. Series descriptions (top 30)
+Description
+rsfMRI_RL                                                     1046
+rsfMRI_LR                                                      934
+ep2d_RESTING_STATE                                             577
+rsFMRI ep2dREPEAT                                              373
+rsFMRI ep2d                                                    372
+rsfMRI_PA                                                      215
+rsfMRI_AP                                                      215
+R>L RESTING STATE FMRI ep2d_fid_basic_bold                     182
+L>R RESTING STATE FMRI ep2d_fid_basic_bold                     179
+NM-MT                                                          171
+2D GRE_MT                                                      169
+ep2d_bold_rest                                                  61
+RSFMRI_RL                                                       61
+RSFMRI_LR                                                       61
+repeat_BOLD_RS ACPC_LINE                                        58
+BOLD_RS ACPC_LINE                                               57
+rsfMRI_LR_split_1                                               56
+rsfMRI_RL_split_1                                               56
+2D GRE-MT                                                       56
+rsfMRI_L_R                                                      54
+2D GRE MT MTC-NO                                                54
+DTI_revB0_AP                                                    40
+rsfMRI_RL (no music, awake, eyes open)                          37
+rsfMRI_LR (phase encoding - must be L>>R ... rotation -90)      33
+DTI_B0_PA                                                       28
+Ax rsfMRI FREQ A_P                                              15
+Repeat rsfMRI LR (FS-R)                                         11
+rsfMRI RL (FS-L)                                                11
+NM - MT                                                          7
+RESTING STATE fMRI FAT SHIFT RIGHT                               7
+
+2. Images whose description looks like resting-state: 4551 of 5289; subjects: 1828
+   Descriptions NOT counted as resting-state (top 15; check this list)
+Description
+NM-MT                                         171
+2D GRE_MT                                     169
+ep2d_bold_rest                                 61
+repeat_BOLD_RS ACPC_LINE                       58
+BOLD_RS ACPC_LINE                              57
+2D GRE-MT                                      56
+2D GRE MT MTC-NO                               54
+DTI_revB0_AP                                   40
+DTI_B0_PA                                      28
+NM - MT                                         7
+MRI_BOLD_RL                                     6
+MRI_BOLD _LR                                    6
+fMRI_ep2d_bold_RL_AC-PC LINE_OJOS ABIERTOS      6
+fMRI_ep2d_bold_LR                               6
+2 NM-GRE                                        3
+
+3. Image type among resting-state images
+Type
+Original    4551
+
