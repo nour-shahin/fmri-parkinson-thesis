@@ -7,14 +7,16 @@ many scans would pass a mean FD limit of 0.3 mm (the limit in docs/qc_rules.md).
 Saved to results/ppmi_report_audit.txt.
 
 Run from the project folder:
-    python scripts\53_ppmi_report_audit.py
+    python scripts\53_ppmi_report_audit.py          (mean FD limit 0.3 mm)
+    python scripts\53_ppmi_report_audit.py 0.5      (any other limit, in mm)
 """
+import sys
 from pathlib import Path
 
 import pandas as pd
 
 BASE = Path("data/ppmi/clinical")
-LIMIT = 0.3
+LIMIT = float(sys.argv[1]) if len(sys.argv) > 1 else 0.3   # mean FD limit in mm; try: python scripts\\53_ppmi_report_audit.py 0.5
 lines = []
 
 
