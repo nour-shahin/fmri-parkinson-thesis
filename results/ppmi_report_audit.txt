@@ -63,30 +63,30 @@ PD              242.0  0.335  0.180  0.108  0.205  0.308  0.402  1.027
 Prodromal        44.0  0.305  0.133  0.148  0.209  0.274  0.348  0.758
 SWEDD            18.0  0.502  0.336  0.184  0.286  0.426  0.505  1.219
 
-7. Scans passing the mean FD limit of 0.3 mm (rows) by cohort (columns)
+7. Scans passing the mean FD limit of 0.5 mm (rows) by cohort (columns)
 Cohort         Control  GenCohortPD  GenCohortUnaff   PD  Prodromal  SWEDD
 MeanFD                                                                    
-MeanFD <= 0.3       10            7              19  116         26      5
-MeanFD > 0.3        14           10              20  126         18     13
+MeanFD <= 0.5       17           10              32  211         39     13
+MeanFD > 0.5         7            7               7   31          5      5
 
 8. Participants whose FIRST scan passes the limit (rows) by cohort (columns)
 Cohort  Control  GenCohortPD  GenCohortUnaff  PD  Prodromal  SWEDD
 MeanFD                                                            
-fail         13            7              12  50          8     10
-pass          9            5              13  52         11      4
+fail          6            4               4  10          0      3
+pass         16            8              21  92         19     11
 
 9. First scan: cohort and medication usage (rows) by mean FD pass or fail (columns)
 MeanFD                fail  pass
 Cohort      MedUsage            
 GenCohortPD OFF          1     1
-            ON           6     4
-PD          OFF          1     6
-            ON          22    11
-            denovo      14    23
-            unknown     13    12
-Prodromal   ON           1     1
+            ON           3     7
+PD          OFF          0     7
+            ON           6    27
+            denovo       4    33
+            unknown      0    25
+Prodromal   ON           0     2
 SWEDD       OFF          0     1
-            ON           1     0
-            denovo       7     3
+            ON           0     1
+            denovo       1     9
             unknown      2     0
 
