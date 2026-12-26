@@ -1,0 +1,92 @@
+Scans (rows): 384; participants: 194
+
+1. Dictionary entries (metadata only)
+      Column name                                                                                                                                                                       Definition    Code                                                                                                 Decode
+0          Cohort                                                                                                                               Study cohort in which the participant was enrolled                                                                                                               
+1   VisitCategory                                                                                                           Categorized visit ID, based on the nearest baseline or annual visit ID      BL                                                                                         Baseline visit
+2   VisitCategory                                                                                                                                                                                      V04                                                                        Annual visit 12 months since BL
+3   VisitCategory                                                                                                                                                                                      V06                                                                        Annual visit 24 months since BL
+4   VisitCategory                                                                                                                                                                                      V10                                                                        Annual visit 48 months since BL
+5   VisitCategory                                                                                                                                                                                      V12                                                                        Annual visit 60 months since BL
+6   MonthsSinceBL                                                                                                                                            Number of months since baseline visit                                                                                                               
+7        MedUsage                                                                                                                             Medication usage at the time of the rs-fMRI sequence                                          Participant is not taking PD medications because it is not applicable
+8        MedUsage                                                                                                                                                                                   denovo                                          Patient is not taking PD medications because they are de novo
+9        MedUsage                                                                                                                                                                                       ON                 Patient took dopaminergic medications within (≤) 6 hours prior to the rs-fMRI sequence
+10       MedUsage                                                                                                                                                                                      OFF  Patient did not take dopaminergic medications for more than (>) 6 hours prior to the rs-fMRI sequence
+11   HoursElapsed  If medication usage is ON or OFF (i.e., subject is taking PD medications at the time of scan), the hours elapsed since the most recent dose to the time of the rs-fMRI sequence                                                                                                               
+12   TotalVolumes                                                                                                                                  Total volumes collected in the rs-fMRI sequence                                                                                                               
+13         MeanGS                                                                                                                                                       Mean global signal z-score                                                                                                               
+14          MaxFD                                                                                                                   Maximum FD (in mm), calculated according to Power et al., 2012                                                                                                               
+15         MeanFD                                                                                                                      Mean FD (in mm), calculated according to Power et al., 2012                                                                                                               
+
+2. Scans and participants per cohort
+                scans  participants
+Cohort                             
+Control            24            22
+GenCohortPD        17            12
+GenCohortUnaff     39            25
+PD                242           102
+Prodromal          44            19
+SWEDD              18            14
+
+3. Scans per visit category (rows) and cohort (columns)
+Cohort         Control  GenCohortPD  GenCohortUnaff  PD  Prodromal  SWEDD
+VisitCategory                                                            
+BL                   3           12              25  19         17      2
+V04                  8            0               0  63         13      4
+V06                  0            5              12  79         14     12
+V10                 12            0               2  79          0      0
+V12                  1            0               0   2          0      0
+
+4. Medication usage (rows) by cohort (columns), scans
+Cohort    GenCohortPD   PD  Prodromal  SWEDD
+MedUsage                                    
+OFF                 3   24          0      1
+ON                 13  120          3      1
+denovo              0   53          0     13
+unknown             1   45          0      3
+
+5. Number of volumes per scan (top values)
+TotalVolumes
+210    376
+164      6
+112      1
+126      1
+
+6. Mean framewise displacement (mm) per cohort
+                count   mean    std    min    25%    50%    75%    max
+Cohort                                                                
+Control          24.0  0.427  0.268  0.158  0.252  0.346  0.522  1.370
+GenCohortPD      17.0  0.495  0.401  0.123  0.195  0.387  0.574  1.535
+GenCohortUnaff   39.0  0.345  0.192  0.090  0.193  0.312  0.422  0.894
+PD              242.0  0.335  0.180  0.108  0.205  0.308  0.402  1.027
+Prodromal        44.0  0.305  0.133  0.148  0.209  0.274  0.348  0.758
+SWEDD            18.0  0.502  0.336  0.184  0.286  0.426  0.505  1.219
+
+7. Scans passing the mean FD limit of 0.3 mm (rows) by cohort (columns)
+Cohort         Control  GenCohortPD  GenCohortUnaff   PD  Prodromal  SWEDD
+MeanFD                                                                    
+MeanFD <= 0.3       10            7              19  116         26      5
+MeanFD > 0.3        14           10              20  126         18     13
+
+8. Participants whose FIRST scan passes the limit (rows) by cohort (columns)
+Cohort  Control  GenCohortPD  GenCohortUnaff  PD  Prodromal  SWEDD
+MeanFD                                                            
+fail         13            7              12  50          8     10
+pass          9            5              13  52         11      4
+
+9. First scan: cohort and medication usage (rows) by mean FD pass or fail (columns)
+MeanFD                fail  pass
+Cohort      MedUsage            
+GenCohortPD OFF          1     1
+            ON           6     4
+PD          OFF          1     6
+            ON          22    11
+            denovo      14    23
+            unknown     13    12
+Prodromal   ON           1     1
+SWEDD       OFF          0     1
+            ON           1     0
+            denovo       7     3
+            unknown      2     0
+
