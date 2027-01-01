@@ -26,11 +26,12 @@ Date of this amendment: **CONFIRM (YYYY-MM-DD)**
 
 ## Added rules
 
-1. **Several runs in one session** (for example the RL and LR series): each run is checked on its own; the participant is
-   kept if at least one run passes; features are averaged over the runs that pass (same as for NEUROCON).
-2. **One visit per participant for the main analysis**: the baseline visit, or the first visit with a usable scan if there is
-   no baseline scan. Later visits are used only for the prediction analysis and never in the same cross-validation fold as
-   the participant's other scans.
+1. **Several runs in one session** (for example the RL and LR series): the main analysis uses ONE run per participant,
+   the first listed series (RL before LR). If that run fails the numeric rules and a second run exists, the second run is
+   used instead and the number of such replacements is reported. (Reason: processing both doubles the time per participant.)
+2. **One visit per participant**: the first visit with a usable resting-state scan. For the prediction task that scan must
+   come before any PD diagnosis. Later visits are never mixed into the same cross-validation fold as the participant's
+   first scan.
 3. **Visual checks**: unchanged if the sample has at most 150 participants. If it is larger (CONFIRM): all scans with a
    mean FD between 0.3 and 0.5 mm, plus a random 25% of the remaining scans (random seed written in the thesis log).
 4. **Medication state**: taken from PPMI's own annotation (de novo, OFF, ON) where available. It is reported per group and
